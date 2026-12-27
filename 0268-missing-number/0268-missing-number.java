@@ -1,14 +1,12 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int n = nums.length;
-        int expectedSum = n * (n + 1) / 2;;
-        int currentSum = 0;
-        int missing=0;
-
-        for (int i = 0; i < nums.length; i++) { 
-            currentSum += nums[i];
-             missing = expectedSum - currentSum;
+        int n=nums.length,sum=0;
+        int expectedSum=n*(n+1)/2;
+        for(int num:nums){
+            sum+=num;
         }
-        return missing;
+        int missingNum=expectedSum-sum;
+        System.out.println(expectedSum);
+        return missingNum;
     }
 }
